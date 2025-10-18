@@ -1,0 +1,3 @@
+# sssz
+
+> An awesome project.
